@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
 import { FaWhatsapp, FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
 import Navbar from "../../components/Navbar";  
 import Footer from "../../components/Footer";  
@@ -120,8 +119,22 @@ export default function ContactPage() {
         </div>
       </section>
 
+      {/* GOOGLE MAP */}
+      <section className="max-w-7xl mx-auto px-6 pb-16">
+        <h2 className="text-3xl md:text-4xl font-bold text-[#147595] mb-6">Our Location</h2>
+        <div className="w-full h-96 rounded-3xl overflow-hidden shadow-2xl">
+          <iframe
+            title="Valley Coats Location"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3302.9445677893487!2d31.730564075002245!3d-28.232803282608816!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1ef8054f2e9bbf9f%3A0x6f43dce7e1b2c623!2sKwaMbonambi%2C%20KwaZulu-Natal%2C%20South%20Africa!5e0!3m2!1sen!2sza!4v1707840386376!5m2!1sen!2sza"
+            className="w-full h-full border-0"
+            allowFullScreen
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </section>
+
       <Footer />
-      
     </main>
   );
 }

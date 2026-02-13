@@ -3,8 +3,8 @@
 import { FaWhatsapp } from "react-icons/fa";
 
 export default function WhatsAppButton() {
-  const phoneNumber = "27723340746"; // iMvelenhle WhatsApp number (country code + number)
-  const message = "Hello! I would like to inquire about iMvelenhle Cleaning Services.";
+  const phoneNumber = "27723340746"; // Valley Coats WhatsApp number (country code + number)
+  const message = "Hello! I would like to inquire about Valley Coats decorative coatings and architectural finishes.";
 
   return (
     <a
@@ -15,7 +15,7 @@ export default function WhatsAppButton() {
         fixed 
         bottom-6 
         right-6 
-        bg-[#c70207] 
+        bg-[#147595] 
         p-4 
         rounded-full 
         shadow-xl 
@@ -24,9 +24,9 @@ export default function WhatsAppButton() {
         transition-transform 
         z-50
       "
-      title="Chat with us on WhatsApp"
+      title="Chat with Valley Coats on WhatsApp"
     >
-      <FaWhatsapp className="w-6 h-6 text-[#147595]" />
+      <FaWhatsapp className="w-6 h-6 text-white" />
     </a>
   );
 }
