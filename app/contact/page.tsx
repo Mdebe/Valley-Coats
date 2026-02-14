@@ -19,7 +19,7 @@ export default function ContactPage() {
   const [service, setService] = useState(services[0]);
   const [message, setMessage] = useState("");
 
-  const phoneNumber = "27723340746";
+  const phoneNumber = "27676544438";
 
   const sendWhatsApp = () => {
     const text = `Hello! My name is ${name} (${email}). I would like to inquire about the service: ${service}. Message: ${message}`;
@@ -44,7 +44,7 @@ export default function ContactPage() {
             <div className="space-y-4">
               <div className="flex items-center gap-4 text-gray-700">
                 <FaPhoneAlt className="text-[#147595] w-6 h-6" />
-                <span>+27 72 3340 746</span>
+                <span>+27676544438</span>
               </div>
               <div className="flex items-center gap-4 text-gray-700">
                 <FaWhatsapp className="text-[#147595] w-6 h-6" />

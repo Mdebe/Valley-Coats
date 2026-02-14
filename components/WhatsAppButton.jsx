@@ -3,7 +3,7 @@
 import { FaWhatsapp } from "react-icons/fa";
 
 export default function WhatsAppButton() {
-  const phoneNumber = "27723340746"; // Valley Coats WhatsApp number (country code + number)
+  const phoneNumber = "27676544438"; // Valley Coats WhatsApp number (country code + number)
   const message = "Hello! I would like to inquire about Valley Coats decorative coatings and architectural finishes.";
 
   return (

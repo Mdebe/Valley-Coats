@@ -57,7 +57,7 @@ export default function Footer() {
         <div>
           <h4 className="font-bold mb-4 text-lg">Contact</h4>
           <ul className="space-y-2 text-gray-300">
-            <li>📞 035 880 0303 / 067 654 4438</li>
+            <li>📞 035 880 0303 / +27676544438</li>
             <li>✉️ info@valleycoats.co.za</li>
             <li>📍 13 Regia Street, KwaMbonambi, KZN</li>
           </ul>
